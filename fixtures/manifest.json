@@ -1,0 +1,82 @@
+[
+  {
+    "id": "test-hizmet-dokumu-yeter-4a",
+    "fileName": "test-hizmet-dokumu-yeter-4a.pdf",
+    "title": "T.C. SOSYAL GÜVENLİK KURUMU TESCİL VE HİZMET DÖKÜMÜ",
+    "type": "Hizmet Dökümü",
+    "serviceType": "Engelli emeklilik analizi",
+    "documentSummary": "Test belgesi: Barkodlu SGK Tescil ve Hizmet Dökümü. Kapsam 4A, ilk tescil 15.01.2010, toplam 4680 prim günü. Hizmet süresi ve prim günleri yeterli senaryo."
+  },
+  {
+    "id": "test-hizmet-dokumu-eksik-prim-4a",
+    "fileName": "test-hizmet-dokumu-eksik-prim-4a.pdf",
+    "title": "T.C. SOSYAL GÜVENLİK KURUMU TESCİL VE HİZMET DÖKÜMÜ",
+    "type": "Hizmet Dökümü",
+    "serviceType": "Engelli emeklilik analizi",
+    "documentSummary": "Test belgesi: Barkodlu SGK Tescil ve Hizmet Dökümü. Kapsam 4A, ilk tescil 20.05.2012, toplam 3200 prim günü. Prim günü eksik senaryo."
+  },
+  {
+    "id": "test-hizmet-dokumu-yeter-4b",
+    "fileName": "test-hizmet-dokumu-yeter-4b.pdf",
+    "title": "T.C. SOSYAL GÜVENLİK KURUMU 4B TESCİL VE HİZMET DÖKÜMÜ",
+    "type": "Hizmet Dökümü",
+    "serviceType": "Eksik prim tamamlama planı",
+    "documentSummary": "Test belgesi: Barkodlu 4B hizmet dökümü. Kapsam 4B, ilk tescil 01.09.2008, toplam 5400 prim günü. Hizmet yeterli 4B senaryosu."
+  },
+  {
+    "id": "test-hizmet-dokumu-eksik-sure-4a",
+    "fileName": "test-hizmet-dokumu-eksik-sure-4a.pdf",
+    "title": "T.C. SOSYAL GÜVENLİK KURUMU TESCİL VE HİZMET DÖKÜMÜ",
+    "type": "Hizmet Dökümü",
+    "serviceType": "Engelli emeklilik analizi",
+    "documentSummary": "Test belgesi: Barkodlu SGK Tescil ve Hizmet Dökümü. Kapsam 4A, ilk tescil 10.02.2018, toplam 2520 prim günü. Hizmet süresi ve prim günü eksik senaryo."
+  },
+  {
+    "id": "test-sgk-red-karari-prim-eksik",
+    "fileName": "test-sgk-red-karari-prim-eksik.pdf",
+    "title": "T.C. SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI TAHSİS TALEBİ RED KARARI",
+    "type": "Ret Kararı",
+    "serviceType": "SGK red itiraz ön analizi",
+    "documentSummary": "Test belgesi: SGK engelli emekliliği red kararı. Ret gerekçesi prim ödeme gün sayısının ve sigortalılık süresinin eksik olması."
+  },
+  {
+    "id": "test-sgk-red-karari-rapor-dusuk",
+    "fileName": "test-sgk-red-karari-rapor-dusuk.pdf",
+    "title": "T.C. SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI ENGELLİ EMEKLİLİĞİ RED KARARI",
+    "type": "Ret Kararı",
+    "serviceType": "SGK red itiraz ön analizi",
+    "documentSummary": "Test belgesi: SGK engelli emekliliği red kararı. Ret gerekçesi sağlık kurulu rapor oranının sınır altında kalması."
+  },
+  {
+    "id": "test-engelli-raporu-olumlu-yuzde-52",
+    "fileName": "test-engelli-raporu-olumlu-yuzde-52.pdf",
+    "title": "T.C. SAĞLIK BAKANLIĞI ERİŞKİNLER İÇİN ENGELLİLİK SAĞLIK KURULU RAPORU",
+    "type": "Engelli Sağlık Kurulu Raporu",
+    "serviceType": "Engelli emeklilik analizi",
+    "documentSummary": "Test belgesi: Erişkin engelli sağlık kurulu raporu. Rapor oranı %52, sürekli. Engelli emekliliği için olumlu rapor senaryosu."
+  },
+  {
+    "id": "test-engelli-raporu-olumlu-yuzde-64",
+    "fileName": "test-engelli-raporu-olumlu-yuzde-64.pdf",
+    "title": "T.C. SAĞLIK BAKANLIĞI ERİŞKİNLER İÇİN ENGELLİLİK SAĞLIK KURULU RAPORU",
+    "type": "Engelli Sağlık Kurulu Raporu",
+    "serviceType": "Maluliyet değerlendirmesi",
+    "documentSummary": "Test belgesi: Erişkin engelli sağlık kurulu raporu. Rapor oranı %64, sürekli. Yüksek oranlı olumlu rapor senaryosu."
+  },
+  {
+    "id": "test-engelli-raporu-sinir-alti-yuzde-38",
+    "fileName": "test-engelli-raporu-sinir-alti-yuzde-38.pdf",
+    "title": "T.C. SAĞLIK BAKANLIĞI ERİŞKİNLER İÇİN ENGELLİLİK SAĞLIK KURULU RAPORU",
+    "type": "Engelli Sağlık Kurulu Raporu",
+    "serviceType": "Engelli emeklilik analizi",
+    "documentSummary": "Test belgesi: Erişkin engelli sağlık kurulu raporu. Rapor oranı %38. Engelli emekliliği sınırının altında kalan rapor senaryosu."
+  },
+  {
+    "id": "test-engelli-raporu-sureli-kontrol",
+    "fileName": "test-engelli-raporu-sureli-kontrol.pdf",
+    "title": "T.C. SAĞLIK BAKANLIĞI ERİŞKİNLER İÇİN ENGELLİLİK SAĞLIK KURULU RAPORU",
+    "type": "Engelli Sağlık Kurulu Raporu",
+    "serviceType": "Engelli emeklilik analizi",
+    "documentSummary": "Test belgesi: Erişkin engelli sağlık kurulu raporu. Rapor oranı %45, süreli ve kontrol gerektiren sınır senaryosu."
+  }
+]
